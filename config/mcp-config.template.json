@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "d365fo-mcp-tools": {
+      "tools": ["*"],
+      "type": "local",
+      "command": "node",
+      "args": [
+        "<PATH-TO-NPM-GLOBAL-MODULES>\\d365fo-mcp\\dist\\index.js"
+      ],
+      "env": {
+        "D365FO_CONFIG": "<PATH-TO-USER-LOCAL-APPDATA>\\d365fo-mcp\\installation\\config\\d365fo-mcp.json"
+      }
+    }
+  }
+}

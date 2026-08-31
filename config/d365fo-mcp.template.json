@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "environment": {
+    "type": "traditional",
+    "packagePath": "<PATH-TO>\\AosService\\PackagesLocalDirectory",
+    "customModels": [
+      "<YourCustomModel1>",
+      "<YourCustomModel2>"
+    ]
+  },
+  "workspace": {
+    "modelName": "<YourExtensionModelName>",
+    "path": "<PATH-TO>\\AosService\\PackagesLocalDirectory\\<YourExtensionModel>\\<Package>",
+    "solutionsPath": "<PATH-TO-YOUR-VS-SOLUTIONS>"
+  },
+  "naming": {
+    "prefix": "<YourIsvPrefix_>"
+  },
+  "index": {
+    "extractMode": "all",
+    "includeLabels": true,
+    "labelLanguages": ["en-US"]
+  },
+  "server": {
+    "mode": "full"
+  },
+  "bridge": {
+    "exePath": "<PATH-TO-USER-LOCAL-APPDATA>\\d365fo-mcp\\installation\\bridge\\D365MetadataBridge.exe"
+  }
+}
